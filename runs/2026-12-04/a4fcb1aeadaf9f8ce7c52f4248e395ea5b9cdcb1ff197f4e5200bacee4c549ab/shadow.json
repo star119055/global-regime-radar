@@ -1,0 +1,216 @@
+{
+  "config_hash": "27595ddfeac277d556532c465da7c31e674d2dfe8d25f63979bde0fa23d3423d",
+  "dataset_hash": "f26f068646a9ffa98cba77e7adbdc4446e1bcc281fa31e4c98f68a8818d7e66b",
+  "decision_time": "2026-12-04T01:16:51.270587+00:00",
+  "disagreements": [
+    {
+      "baseline0_vs_baseline1": 0.0076857994458611745,
+      "baseline0_vs_ukf": 0.03938593528143031,
+      "baseline1_vs_ukf": 0.04707173472729148,
+      "maximum": 0.5393859352814303,
+      "minimum": 0.4923142005541388,
+      "spread": 0.04707173472729148,
+      "state": "A"
+    },
+    {
+      "baseline0_vs_baseline1": 0.09741784151067134,
+      "baseline0_vs_ukf": 0.061328151519604246,
+      "baseline1_vs_ukf": 0.0360896899910671,
+      "maximum": 0.6730506726195109,
+      "minimum": 0.5756328311088396,
+      "spread": 0.09741784151067134,
+      "state": "B"
+    },
+    {
+      "baseline0_vs_baseline1": 0.0,
+      "baseline0_vs_ukf": 3.0531133177191805e-15,
+      "baseline1_vs_ukf": 3.0531133177191805e-15,
+      "maximum": 0.5,
+      "minimum": 0.49999999999999695,
+      "spread": 3.0531133177191805e-15,
+      "state": "C1"
+    },
+    {
+      "baseline0_vs_baseline1": 0.0,
+      "baseline0_vs_ukf": 2.942091015256665e-15,
+      "baseline1_vs_ukf": 2.942091015256665e-15,
+      "maximum": 0.5,
+      "minimum": 0.49999999999999706,
+      "spread": 2.942091015256665e-15,
+      "state": "C2"
+    },
+    {
+      "baseline0_vs_baseline1": 0.07447664978069413,
+      "baseline0_vs_ukf": 0.03293680836915602,
+      "baseline1_vs_ukf": 0.0415398414115381,
+      "maximum": 0.623883132127538,
+      "minimum": 0.5494064823468439,
+      "spread": 0.07447664978069413,
+      "state": "C3"
+    },
+    {
+      "baseline0_vs_baseline1": 0.004256421368189378,
+      "baseline0_vs_ukf": 0.1161018768072049,
+      "baseline1_vs_ukf": 0.12035829817539428,
+      "maximum": 0.5042564213681894,
+      "minimum": 0.3838981231927951,
+      "spread": 0.12035829817539428,
+      "state": "D"
+    }
+  ],
+  "feature_set_version": "live-v5",
+  "generated_at": "2026-12-04T01:16:53.715268+00:00",
+  "missing_requirements": [
+    "A:apcr_did:missing",
+    "A:llier:missing",
+    "A:geoi:missing",
+    "B:auction_quality_stress:missing",
+    "B:auction_dealer_takedown_stress:missing",
+    "B:dealer_balance_sheet:missing",
+    "C1:hormuz_disruption:missing",
+    "C1:crop_balance:missing",
+    "C1:hydro_gas:missing",
+    "C2:external_debt_stress:missing",
+    "C2:reserve_adequacy:missing",
+    "C2:fx_stress:missing",
+    "C3:transformer_lead_time:missing",
+    "D:real_yield_repression:missing",
+    "D:issuance_duration:missing",
+    "D:regulatory_intervention:missing",
+    "D:asset_gap:missing",
+    "source:treasury_auctions:ValueError:could not convert string to float: 'null'",
+    "source:treasury_real_yields:HTTPError:HTTP Error 404: Not Found",
+    "A:coverage=0.000<0.400",
+    "C1:coverage=0.000<0.400",
+    "C2:coverage=0.000<0.400",
+    "D:coverage=0.000<0.400"
+  ],
+  "promotion_eligible": false,
+  "results": [
+    {
+      "engine": "baseline0",
+      "states": [
+        {
+          "confidence": "Low",
+          "state": "A",
+          "value": 0.5,
+          "variance": 0.09
+        },
+        {
+          "confidence": "Low",
+          "state": "B",
+          "value": 0.6730506726195109,
+          "variance": 0.11091980294109767
+        },
+        {
+          "confidence": "Low",
+          "state": "C1",
+          "value": 0.5,
+          "variance": 0.09
+        },
+        {
+          "confidence": "Low",
+          "state": "C2",
+          "value": 0.5,
+          "variance": 0.09
+        },
+        {
+          "confidence": "Medium",
+          "state": "C3",
+          "value": 0.5494064823468439,
+          "variance": 0.06636081426024121
+        },
+        {
+          "confidence": "Low",
+          "state": "D",
+          "value": 0.5,
+          "variance": 0.09
+        }
+      ]
+    },
+    {
+      "engine": "baseline1",
+      "states": [
+        {
+          "confidence": "Low",
+          "state": "A",
+          "value": 0.4923142005541388,
+          "variance": 0.05302099061445943
+        },
+        {
+          "confidence": "High",
+          "state": "B",
+          "value": 0.5756328311088396,
+          "variance": 0.004857325168525106
+        },
+        {
+          "confidence": "Medium",
+          "state": "C1",
+          "value": 0.5,
+          "variance": 0.029956321920406804
+        },
+        {
+          "confidence": "Low",
+          "state": "C2",
+          "value": 0.5,
+          "variance": 0.04447598455807101
+        },
+        {
+          "confidence": "Low",
+          "state": "C3",
+          "value": 0.623883132127538,
+          "variance": 0.07106911017345147
+        },
+        {
+          "confidence": "Low",
+          "state": "D",
+          "value": 0.5042564213681894,
+          "variance": 0.06852362924382358
+        }
+      ]
+    },
+    {
+      "engine": "ukf",
+      "states": [
+        {
+          "confidence": "Low",
+          "state": "A",
+          "value": 0.5393859352814303,
+          "variance": 0.06406321542840268
+        },
+        {
+          "confidence": "Medium",
+          "state": "B",
+          "value": 0.6117225210999067,
+          "variance": 0.01697061146202715
+        },
+        {
+          "confidence": "Low",
+          "state": "C1",
+          "value": 0.49999999999999695,
+          "variance": 0.0860049150765133
+        },
+        {
+          "confidence": "Low",
+          "state": "C2",
+          "value": 0.49999999999999706,
+          "variance": 0.08439302069113291
+        },
+        {
+          "confidence": "High",
+          "state": "C3",
+          "value": 0.5823432907159999,
+          "variance": 0.002830421725735454
+        },
+        {
+          "confidence": "High",
+          "state": "D",
+          "value": 0.3838981231927951,
+          "variance": 0.0059717908726865335
+        }
+      ]
+    }
+  ],
+  "run_id": "a4fcb1aeadaf9f8ce7c52f4248e395ea5b9cdcb1ff197f4e5200bacee4c549ab",
+  "status": "PENDING_DATA"
+}
