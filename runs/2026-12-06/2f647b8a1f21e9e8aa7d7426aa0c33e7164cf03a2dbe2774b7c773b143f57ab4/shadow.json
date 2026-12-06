@@ -1,0 +1,214 @@
+{
+  "config_hash": "27595ddfeac277d556532c465da7c31e674d2dfe8d25f63979bde0fa23d3423d",
+  "dataset_hash": "0fb5d5d2b0722d6c87daf53429980541ba5ff79455ed15302a575f84d45aec83",
+  "decision_time": "2026-12-06T07:54:47.163892+00:00",
+  "disagreements": [
+    {
+      "baseline0_vs_baseline1": 0.007946962842614813,
+      "baseline0_vs_ukf": 0.03959142673047267,
+      "baseline1_vs_ukf": 0.04753838957308748,
+      "maximum": 0.5395914267304727,
+      "minimum": 0.4920530371573852,
+      "spread": 0.04753838957308748,
+      "state": "A"
+    },
+    {
+      "baseline0_vs_baseline1": 0.03100155279123251,
+      "baseline0_vs_ukf": 0.06980626840748516,
+      "baseline1_vs_ukf": 0.03880471561625265,
+      "maximum": 0.6139525860358653,
+      "minimum": 0.5441463176283802,
+      "spread": 0.06980626840748516,
+      "state": "B"
+    },
+    {
+      "baseline0_vs_baseline1": 0.0,
+      "baseline0_vs_ukf": 1.3322676295501878e-15,
+      "baseline1_vs_ukf": 1.3322676295501878e-15,
+      "maximum": 0.5,
+      "minimum": 0.49999999999999867,
+      "spread": 1.3322676295501878e-15,
+      "state": "C1"
+    },
+    {
+      "baseline0_vs_baseline1": 0.0,
+      "baseline0_vs_ukf": 2.1649348980190553e-15,
+      "baseline1_vs_ukf": 2.1649348980190553e-15,
+      "maximum": 0.5,
+      "minimum": 0.49999999999999784,
+      "spread": 2.1649348980190553e-15,
+      "state": "C2"
+    },
+    {
+      "baseline0_vs_baseline1": 0.07404301023712778,
+      "baseline0_vs_ukf": 0.03262671000188844,
+      "baseline1_vs_ukf": 0.041416300235239345,
+      "maximum": 0.6234494925839716,
+      "minimum": 0.5494064823468439,
+      "spread": 0.07404301023712778,
+      "state": "C3"
+    },
+    {
+      "baseline0_vs_baseline1": 0.09520148812953011,
+      "baseline0_vs_ukf": 0.026918976078064816,
+      "baseline1_vs_ukf": 0.12212046420759493,
+      "maximum": 0.5041173890473644,
+      "minimum": 0.38199692483976944,
+      "spread": 0.12212046420759493,
+      "state": "D"
+    }
+  ],
+  "feature_set_version": "live-v5",
+  "generated_at": "2026-12-06T07:54:49.839789+00:00",
+  "missing_requirements": [
+    "A:apcr_did:missing",
+    "A:llier:missing",
+    "A:geoi:missing",
+    "B:auction_quality_stress:missing",
+    "B:auction_dealer_takedown_stress:missing",
+    "B:dealer_balance_sheet:missing",
+    "C1:hormuz_disruption:missing",
+    "C1:crop_balance:missing",
+    "C1:hydro_gas:missing",
+    "C2:external_debt_stress:missing",
+    "C2:reserve_adequacy:missing",
+    "C2:fx_stress:missing",
+    "C3:transformer_lead_time:missing",
+    "D:issuance_duration:missing",
+    "D:regulatory_intervention:missing",
+    "D:asset_gap:missing",
+    "source:treasury_auctions:ValueError:could not convert string to float: 'null'",
+    "A:coverage=0.000<0.400",
+    "C1:coverage=0.000<0.400",
+    "C2:coverage=0.000<0.400",
+    "D:coverage=0.250<0.400"
+  ],
+  "promotion_eligible": false,
+  "results": [
+    {
+      "engine": "baseline0",
+      "states": [
+        {
+          "confidence": "Low",
+          "state": "A",
+          "value": 0.5,
+          "variance": 0.09
+        },
+        {
+          "confidence": "Medium",
+          "state": "B",
+          "value": 0.5441463176283802,
+          "variance": 0.07003445715132985
+        },
+        {
+          "confidence": "Low",
+          "state": "C1",
+          "value": 0.5,
+          "variance": 0.09
+        },
+        {
+          "confidence": "Low",
+          "state": "C2",
+          "value": 0.5,
+          "variance": 0.09
+        },
+        {
+          "confidence": "Medium",
+          "state": "C3",
+          "value": 0.5494064823468439,
+          "variance": 0.0664705767110604
+        },
+        {
+          "confidence": "Low",
+          "state": "D",
+          "value": 0.40891590091783425,
+          "variance": 0.09488893931682936
+        }
+      ]
+    },
+    {
+      "engine": "baseline1",
+      "states": [
+        {
+          "confidence": "Low",
+          "state": "A",
+          "value": 0.4920530371573852,
+          "variance": 0.052210282555290866
+        },
+        {
+          "confidence": "High",
+          "state": "B",
+          "value": 0.5751478704196127,
+          "variance": 0.0047981921875824155
+        },
+        {
+          "confidence": "Medium",
+          "state": "C1",
+          "value": 0.5,
+          "variance": 0.029140616338494636
+        },
+        {
+          "confidence": "Low",
+          "state": "C2",
+          "value": 0.5,
+          "variance": 0.043620604382458954
+        },
+        {
+          "confidence": "Low",
+          "state": "C3",
+          "value": 0.6234494925839716,
+          "variance": 0.07012225878344602
+        },
+        {
+          "confidence": "Low",
+          "state": "D",
+          "value": 0.5041173890473644,
+          "variance": 0.06815877575343658
+        }
+      ]
+    },
+    {
+      "engine": "ukf",
+      "states": [
+        {
+          "confidence": "Low",
+          "state": "A",
+          "value": 0.5395914267304727,
+          "variance": 0.06349901540876678
+        },
+        {
+          "confidence": "Medium",
+          "state": "B",
+          "value": 0.6139525860358653,
+          "variance": 0.01725950966692536
+        },
+        {
+          "confidence": "Low",
+          "state": "C1",
+          "value": 0.49999999999999867,
+          "variance": 0.08622137960226561
+        },
+        {
+          "confidence": "Low",
+          "state": "C2",
+          "value": 0.49999999999999784,
+          "variance": 0.08455630448634775
+        },
+        {
+          "confidence": "High",
+          "state": "C3",
+          "value": 0.5820331923487323,
+          "variance": 0.0028164110709786136
+        },
+        {
+          "confidence": "High",
+          "state": "D",
+          "value": 0.38199692483976944,
+          "variance": 0.005938401711244419
+        }
+      ]
+    }
+  ],
+  "run_id": "2f647b8a1f21e9e8aa7d7426aa0c33e7164cf03a2dbe2774b7c773b143f57ab4",
+  "status": "PENDING_DATA"
+}
