@@ -1,0 +1,214 @@
+{
+  "config_hash": "27595ddfeac277d556532c465da7c31e674d2dfe8d25f63979bde0fa23d3423d",
+  "dataset_hash": "610b45c1d830b61765536199ea1182823f7df8f1433cbd6bd94e65f718b978d5",
+  "decision_time": "2026-12-17T06:16:24.058638+00:00",
+  "disagreements": [
+    {
+      "baseline0_vs_baseline1": 0.009186566649059702,
+      "baseline0_vs_ukf": 0.048452462166921784,
+      "baseline1_vs_ukf": 0.057639028815981486,
+      "maximum": 0.5484524621669218,
+      "minimum": 0.4908134333509403,
+      "spread": 0.057639028815981486,
+      "state": "A"
+    },
+    {
+      "baseline0_vs_baseline1": 0.017897014228709707,
+      "baseline0_vs_ukf": 0.02440372759709053,
+      "baseline1_vs_ukf": 0.04230074182580024,
+      "maximum": 0.6117849956802961,
+      "minimum": 0.5694842538544959,
+      "spread": 0.04230074182580024,
+      "state": "B"
+    },
+    {
+      "baseline0_vs_baseline1": 0.0,
+      "baseline0_vs_ukf": 3.552713678800501e-15,
+      "baseline1_vs_ukf": 3.552713678800501e-15,
+      "maximum": 0.5,
+      "minimum": 0.49999999999999645,
+      "spread": 3.552713678800501e-15,
+      "state": "C1"
+    },
+    {
+      "baseline0_vs_baseline1": 0.0,
+      "baseline0_vs_ukf": 2.3869795029440866e-15,
+      "baseline1_vs_ukf": 2.3869795029440866e-15,
+      "maximum": 0.5,
+      "minimum": 0.4999999999999976,
+      "spread": 2.3869795029440866e-15,
+      "state": "C2"
+    },
+    {
+      "baseline0_vs_baseline1": 0.07745460861478481,
+      "baseline0_vs_ukf": 0.035962282360497144,
+      "baseline1_vs_ukf": 0.04149232625428767,
+      "maximum": 0.6213644887070572,
+      "minimum": 0.5439098800922724,
+      "spread": 0.07745460861478481,
+      "state": "C3"
+    },
+    {
+      "baseline0_vs_baseline1": 0.07891329131858665,
+      "baseline0_vs_ukf": 0.05052103741350672,
+      "baseline1_vs_ukf": 0.12943432873209337,
+      "maximum": 0.5035461571374958,
+      "minimum": 0.37411182840540247,
+      "spread": 0.12943432873209337,
+      "state": "D"
+    }
+  ],
+  "feature_set_version": "live-v5",
+  "generated_at": "2026-12-17T06:16:26.593595+00:00",
+  "missing_requirements": [
+    "A:apcr_did:missing",
+    "A:llier:missing",
+    "A:geoi:missing",
+    "B:auction_quality_stress:missing",
+    "B:auction_dealer_takedown_stress:missing",
+    "B:dealer_balance_sheet:missing",
+    "C1:hormuz_disruption:missing",
+    "C1:crop_balance:missing",
+    "C1:hydro_gas:missing",
+    "C2:external_debt_stress:missing",
+    "C2:reserve_adequacy:missing",
+    "C2:fx_stress:missing",
+    "C3:transformer_lead_time:missing",
+    "D:issuance_duration:missing",
+    "D:regulatory_intervention:missing",
+    "D:asset_gap:missing",
+    "source:treasury_auctions:ValueError:could not convert string to float: 'null'",
+    "A:coverage=0.000<0.400",
+    "C1:coverage=0.000<0.400",
+    "C2:coverage=0.000<0.400",
+    "D:coverage=0.250<0.400"
+  ],
+  "promotion_eligible": false,
+  "results": [
+    {
+      "engine": "baseline0",
+      "states": [
+        {
+          "confidence": "Low",
+          "state": "A",
+          "value": 0.5,
+          "variance": 0.09
+        },
+        {
+          "confidence": "Medium",
+          "state": "B",
+          "value": 0.5873812680832056,
+          "variance": 0.07745322901774357
+        },
+        {
+          "confidence": "Low",
+          "state": "C1",
+          "value": 0.5,
+          "variance": 0.09
+        },
+        {
+          "confidence": "Low",
+          "state": "C2",
+          "value": 0.5,
+          "variance": 0.09
+        },
+        {
+          "confidence": "Medium",
+          "state": "C3",
+          "value": 0.5439098800922724,
+          "variance": 0.06646777699562796
+        },
+        {
+          "confidence": "Low",
+          "state": "D",
+          "value": 0.4246328658189092,
+          "variance": 0.08704061474401163
+        }
+      ]
+    },
+    {
+      "engine": "baseline1",
+      "states": [
+        {
+          "confidence": "Low",
+          "state": "A",
+          "value": 0.4908134333509403,
+          "variance": 0.048598573466675996
+        },
+        {
+          "confidence": "High",
+          "state": "B",
+          "value": 0.5694842538544959,
+          "variance": 0.004572195700547948
+        },
+        {
+          "confidence": "Medium",
+          "state": "C1",
+          "value": 0.5,
+          "variance": 0.02576395113257538
+        },
+        {
+          "confidence": "Medium",
+          "state": "C2",
+          "value": 0.5,
+          "variance": 0.03990257201407714
+        },
+        {
+          "confidence": "Low",
+          "state": "C3",
+          "value": 0.6213644887070572,
+          "variance": 0.06579808706502047
+        },
+        {
+          "confidence": "Low",
+          "state": "D",
+          "value": 0.5035461571374958,
+          "variance": 0.0664640130993786
+        }
+      ]
+    },
+    {
+      "engine": "ukf",
+      "states": [
+        {
+          "confidence": "Low",
+          "state": "A",
+          "value": 0.5484524621669218,
+          "variance": 0.06004449858804047
+        },
+        {
+          "confidence": "Medium",
+          "state": "B",
+          "value": 0.6117849956802961,
+          "variance": 0.017896831188727712
+        },
+        {
+          "confidence": "Low",
+          "state": "C1",
+          "value": 0.49999999999999645,
+          "variance": 0.08725861755121901
+        },
+        {
+          "confidence": "Low",
+          "state": "C2",
+          "value": 0.4999999999999976,
+          "variance": 0.08533914439894079
+        },
+        {
+          "confidence": "High",
+          "state": "C3",
+          "value": 0.5798721624527695,
+          "variance": 0.002704005552674497
+        },
+        {
+          "confidence": "High",
+          "state": "D",
+          "value": 0.37411182840540247,
+          "variance": 0.005746092888015642
+        }
+      ]
+    }
+  ],
+  "run_id": "3b19ed86743319f8eb4ebff4b22a8efee1c8e1d66254f976af17196ee7d2b032",
+  "status": "PENDING_DATA"
+}
