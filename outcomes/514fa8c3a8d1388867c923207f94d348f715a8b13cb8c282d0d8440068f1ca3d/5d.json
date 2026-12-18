@@ -1,0 +1,48 @@
+{
+  "engines": [
+    {
+      "absolute_errors": {
+        "B": 0.07163528697939348,
+        "C3": 0.01645833779156458
+      },
+      "engine": "baseline0",
+      "mae": 0.04404681238547903
+    },
+    {
+      "absolute_errors": {
+        "B": 0.07590476247793443,
+        "C3": 0.05639878968520762
+      },
+      "engine": "baseline1",
+      "mae": 0.06615177608157102
+    },
+    {
+      "absolute_errors": {
+        "B": 0.12362857670355087,
+        "C3": 0.015391202398955972
+      },
+      "engine": "ukf",
+      "mae": 0.06950988955125342
+    }
+  ],
+  "horizon_days": 5,
+  "metric_semantics": "forward_consistency_against_later_observed_composite;not_prediction_accuracy",
+  "minimum_target_coverage": 0.4,
+  "origin_decision_time": "2026-12-12T14:57:23.364149+00:00",
+  "origin_run_id": "514fa8c3a8d1388867c923207f94d348f715a8b13cb8c282d0d8440068f1ca3d",
+  "target_decision_time": "2026-12-18T05:41:35.118128+00:00",
+  "target_lag_days": 0.6140249303125,
+  "target_run_id": "8cac957ba6c49cf123c8b208567c0a38c2596e35b11d412ab1bd1479cc4029c6",
+  "targets": [
+    {
+      "coverage": 0.4,
+      "observed_composite": 0.4999999999999962,
+      "state": "B"
+    },
+    {
+      "coverage": 0.6666666666666666,
+      "observed_composite": 0.5658648201384084,
+      "state": "C3"
+    }
+  ]
+}
